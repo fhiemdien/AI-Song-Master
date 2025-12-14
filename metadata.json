@@ -1,0 +1,5 @@
+{
+  "name": "AI Song Master",
+  "description": "An AI-powered application to analyze and provide mastering suggestions for your songs, optimized for streaming platforms. Upload your track, let the AI analyze it, and receive a professional mastering report.",
+  "requestFramePermissions": []
+}
